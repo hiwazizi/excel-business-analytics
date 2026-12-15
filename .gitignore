@@ -1,0 +1,9 @@
+*
+!*/
+!.gitignore
+!README.md
+!sales/sales.xlsx
+!fleet/fleet.xlsx
+!payroll/payroll.xlsx
+!dashboard.png
+!verify.py
